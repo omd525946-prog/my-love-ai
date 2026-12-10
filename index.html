@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4f8"><meta name="description" content="My Love AI — বাংলা AI সহকারী">
+<title>My Love AI</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="ambient" id="ambient" aria-hidden="true"></div>
+<header class="top">
+  <div class="top-actions"><button id="effectToggle" class="soft-btn">✦ Effect On</button><button id="accountBtn" class="soft-btn">লগইন</button></div>
+  <a class="brand" href="#"><span class= "logo">♥</span><span><b>My Love AI</b><small>বাংলায় কথা বলি, নতুন কিছু শিখি</small></span></a>
+</header>
+<main>
+  <section class="welcome">
+    <div class="big-heart">♥</div><h1>স্বাগতম My Love AI-তে</h1>
+    <p>তোমার কথার বিষয় অনুযায়ী বদলে যাবে চ্যাটের আবহ</p>
+    <span id="themeName" class="theme-chip">💗 ভালোবাসার আবহ</span>
+  </section>
+  <section class="chat-card">
+    <div class="chat-head"><div><b>My Love AI</b><small id="statusText">লগইন করলে AI চ্যাট চালু হবে</small></div><button id="clearBtn" class="soft-btn">চ্যাট মুছুন</button></div>
+    <div id="chat" class="chat" aria-live="polite"><div class="bubble bot">হ্যালো! আমি My Love AI। লগইন করে আমার সঙ্গে বাংলায় কথা বলো।</div></div>
+    <div id="typing" class="typing" hidden>উত্তর তৈরি হচ্ছে <i></i><i></i><i></i></div>
+    <div class="quick"><button data-q="আজ ভালোবাসা ও যত্ন নিয়ে কিছু বলো">💗 ভালোবাসা</button><button data-q="বৃষ্টি নিয়ে সুন্দর কিছু বলো">🌧️ বৃষ্টি</button><button data-q="রাতের আকাশ ও তারা নিয়ে বলো">🌙 রাত</button><button data-q="ফুল নিয়ে বলো">🌸 ফুল</button><button data-q="Free Fire গেম নিয়ে বলো">🎮 গেম</button><button data-q="পড়াশোনায় মনোযোগের উপায় বলো">📚 পড়াশোনা</button></div>
+    <form id="chatForm" class="composer"><input id="messageInput" maxlength="4000" placeholder="লগইন করে মেসেজ লিখো..." autocomplete="off"><button class="send-btn" type="submit">পাঠাও</button></form>
+    <div class="chat-tools"><button id="voiceBtn" class="soft-btn">🎙️ বলুন</button><button id="listenBtn" class="soft-btn">🔊 উত্তর শুনুন</button><button id="memoryBtn" class="soft-btn">🧠 আমার মেমোরি</button></div>
+  </section>
+  <p class="footnote">এটি একটি প্রাথমিক ওয়েব অ্যাপ প্রজেক্ট। AI, অ্যাকাউন্ট ও মেমোরি চালু করতে নিচের সেটআপ নির্দেশনা অনুসরণ করতে হবে। ব্যক্তিগত বা সংবেদনশীল তথ্য চ্যাটে লিখবে না।</p>
+</main>
+
+<div id="authModal" class="modal" hidden><div class="modal-card"><button class="close" data-close="authModal">×</button><h2>তোমার অ্যাকাউন্ট</h2><p>নিজের আলাদা চ্যাট ও মেমোরি রাখতে লগইন করো।</p><label>ইমেইল<input id="email" type="email" autocomplete="email" placeholder="তোমার ইমেইল"></label><label>পাসওয়ার্ড<input id="password" type="password" autocomplete="current-password" minlength="8" placeholder="কমপক্ষে ৮ অক্ষর"></label><div class="modal-actions"><button id="signInBtn" class="send-btn">লগইন</button><button id="signUpBtn" class="soft-btn">নতুন অ্যাকাউন্ট</button></div><small id="authMessage"></small></div></div>
+<div id="memoryModal" class="modal" hidden><div class="modal-card"><button class="close" data-close="memoryModal">×</button><h2>🧠 আমার Personal Memory</h2><p>যে সাধারণ তথ্য ভবিষ্যতে মনে রাখতে চাও, নিজে লিখে সংরক্ষণ করো। পাসওয়ার্ড, ঠিকানা বা গোপন তথ্য লিখবে না।</p><textarea id="memoryText" maxlength="3000" placeholder="যেমন: আমি বাংলায় উত্তর পছন্দ করি..."></textarea><button id="saveMemoryBtn" class="send-btn">মেমোরি সংরক্ষণ</button><small id="memoryMessage"></small></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="/app.js"></script>
+</body></html>
