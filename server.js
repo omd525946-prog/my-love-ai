@@ -2,7 +2,7 @@
 import "dotenv/config";
 import express from "express";
 import helmet from "helmet";
-import rateLimit from "express-rate-limit";
+import { rateLimit } from "express-rate-limit";
 import { createClient } from "@supabase/supabase-js";
 
 const app = express();
