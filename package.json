@@ -1,9 +1,18 @@
 
-"dependencies": {
-  "@supabase/supabase-js": "^2.0.0",
-  "express": "^5.0.0",
-  "dotenv": "^16.0.0",
-  "helmet": "^8.1.0",
-  "express-rate-limit": "^8.0.1"
+{
+  "name": "my-love-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "express": "^5.0.0",
+    "dotenv": "^16.0.0",
+    "helmet": "^8.1.0",
+    "express-rate-limit": "^8.0.1"
+  }
 }
+
 
